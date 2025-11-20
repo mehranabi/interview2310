@@ -6,3 +6,8 @@ export async function generateUniqueId(options: {
   // TODO: Implement this function
   return ''
 }
+
+// prefix = 'SV'
+// parts = 1
+// length = 6
+// return 'SV-5S4D7F'

@@ -19,12 +19,14 @@
 - Pros of App Router with RSC?
 - How do you decide to use a npm package or write your own code?
 
+### On-Prem setup
+
 #### Firebase
 
 Create an event dispatching system via Firebase Functions.
 https://firebase.google.com/docs/functions/firestore-events#function_triggers
 
-#### Data Strucure
+#### Data Structure
 
 Requirements:
 

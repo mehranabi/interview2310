@@ -1,3 +1,7 @@
+// set = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+// count = 3
+// winners = [5, 6, 9]
+
 function pickWinners<T extends any>({
   set,
   count,
@@ -6,12 +10,17 @@ function pickWinners<T extends any>({
   count: number
 }): T[] {
   if (set.length === 0) return []
-  const winners: T[] = []
+  if (count === 0) return []
+  if (count === set.length) return set
+  const winners = new Set<T>()
   const max = Math.min(count, set.length)
-  while (winners.length < max) {
+  while (winners.size < max) {
     const idx = Math.floor(Math.random() * set.length)
     const pick = set[idx]
-    if (!winners.includes(pick)) winners.push(pick)
+    if (!winners.has(pick)) winners.add(pick)
   }
-  return winners
+  return Array.from(winners)
 }
+
+// (Set()).has()
+// [].includes()
